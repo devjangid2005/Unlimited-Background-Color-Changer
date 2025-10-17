@@ -1,0 +1,54 @@
+/* Reset default margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    background-color: #414141;
+    color: aliceblue;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+/* Heading styling */
+#head {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Button styling */
+button {
+    padding: 10px 20px;
+    margin: 8px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#start {
+    background-color: #007bff;
+    color: white;
+}
+
+#start:hover {
+    background-color: #0056b3;
+}
+
+#stop {
+    background-color: #ff4d4d;
+    color: white;
+}
+
+#stop:hover {
+    background-color: #cc0000;
+}
